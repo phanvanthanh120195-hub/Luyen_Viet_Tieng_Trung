@@ -4,6 +4,7 @@
 
 - **Flashcard**: lật thẻ Hán → Việt hoặc Việt → Hán, bấm *Nhớ / Chưa nhớ*. Ôn lại theo hộp Leitner (1 ngày, 3 ngày, 1 tuần, 2 tuần, 1 tháng).
 - **Gõ chữ Hán** (kiểu bảng Excel): bảng 20 từ/bài gồm STT · Giải thích · ô gõ chữ Hán · Check **True/False**. Gõ bằng bộ gõ tiếng Trung, Enter để chấm, nút 👁 xem đáp án; chữ đã gõ được lưu lại.
+- **Luyện câu**: mỗi từ 2 câu mẫu (chữ Hán · pinyin · dịch). Đọc câu tiếng Việt, gõ câu chữ Hán, Check True/False, chữ gõ thiếu/sai tô đỏ. Câu mẫu cũng hiện ở Flashcard, Gõ chữ và Danh sách từ (từ đang học tô đỏ).
 - **Luyện viết chữ Hán**: xem nghĩa và pinyin, tự viết từng nét trên ô chữ điền (米字格). Máy chấm từng nét, sai 3 lần thì gợi ý. Có nút xem hoạt ảnh thứ tự nét.
 - **Trắc nghiệm**: chữ Hán → chọn nghĩa tiếng Việt đúng trong 4 đáp án (hoặc ngược lại). Câu sai được đưa vào "Hay sai" và vào lại hàng ôn flashcard.
 - **Danh sách từ**: tra theo chữ Hán, pinyin không dấu hoặc nghĩa; nghe phát âm; **sửa nghĩa** nếu máy đọc sai từ bản scan.
@@ -37,6 +38,10 @@ Nghĩa tiếng Việt do máy đọc từ ảnh scan: kiểm tra ngẫu nhiên 4
 
 16 từ trong danh sách chính thức không có trong PDF (PDF ghi dạng dài hơn, ví dụ 踢足球 thay cho 踢) — xem `tools/report.txt`.
 
+## Câu ví dụ
+
+`tools/sentences/hsk*.tsv` — mỗi dòng: `chữ Hán ⇥ câu 1 ⇥ dịch 1 ⇥ câu 2 ⇥ dịch 2`. Câu do Claude soạn (không có trong sách), hiện có **HSK1–3 (598 từ, 1.196 câu)**. Pinyin tự tạo bằng `tools/build_sentences.py` (pypinyin theo ngữ cảnh cả câu + pinyin chính thức của từ HSK + quy tắc cho 得/地/长/只…), script cũng kiểm tra mỗi câu chứa đúng từ. Sửa câu: sửa file .tsv rồi chạy `.venv/Scripts/python build_sentences.py`.
+
 ## Tạo lại dữ liệu từ PDF
 
 ```sh
@@ -46,7 +51,7 @@ python -m venv .venv
 .venv/Scripts/python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
 .venv/Scripts/python -m pip install --no-deps vietocr && .venv/Scripts/python -m pip install einops pyyaml requests gdown pillow
 .venv/Scripts/python ocr_all.py      # OCR 156 trang → tools/raw (≈10 phút, chạy lại thì bỏ qua trang đã có)
-.venv/Scripts/python -m pip install pypinyin
+.venv/Scripts/python -m pip install pypinyin jieba
 .venv/Scripts/python build_data.py   # ghép với danh sách chính thức + áp manual.json / vi_fix.json → src/data/words.json
 ```
 

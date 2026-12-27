@@ -7,6 +7,7 @@ Kết quả: ../src/data/words.json + tools/report.txt (các dòng cần xem l�
 import glob, json, os, re, unicodedata
 from difflib import SequenceMatcher
 from collections import defaultdict
+from pypinyin import pinyin as _py, Style as _Style
 from vi_check import bad_syllables, fix_text, syllable_freq
 
 def strip_tones(s: str) -> str:
@@ -19,8 +20,11 @@ official = []
 for lv in range(1, 7):
     for w in json.load(open(f'src/hsk{lv}.json', encoding='utf-8')):
         # Ưu tiên cách đọc thường (forms[0] đôi khi là họ người: 白 "Bái")
-        f = next((x for x in w['forms'] if x['transcriptions']['pinyin'][:1].islower()
-                  and not x['meanings'][0].lower().startswith('surname')), w['forms'][0])
+        cands = [x for x in w['forms'] if x['transcriptions']['pinyin'][:1].islower()
+                 and not x['meanings'][0].lower().startswith('surname')] or w['forms']
+        # Nhiều cách đọc (要 yāo/yào, 吗 má/ma): chọn cách đọc mặc định theo pypinyin
+        common = ''.join(p[0] for p in _py(w['simplified'], style=_Style.TONE))
+        f = next((x for x in cands if x['transcriptions']['pinyin'].replace(' ', '') == common), cands[0])
         official.append({
             'han': w['simplified'], 'level': lv,
             'pinyin': f['transcriptions']['pinyin'].replace(' ', ''),
@@ -233,6 +237,14 @@ for w, rmap in zip(words, rowmap):
     seen[w['han']] = len(merged)
     merged.append((w, rmap))
 words = [{**w, 'id': i + 1} for i, (w, _) in enumerate(merged)]
+# Sửa nghĩa theo chữ Hán (phát hiện khi soạn câu ví dụ) — tools/vi_fix_han.json
+VI_FIX_HAN = json.load(open('vi_fix_han.json', encoding='utf-8')) if os.path.exists('vi_fix_han.json') else {}
+PY_FIX_HAN = json.load(open('pinyin_fix_han.json', encoding='utf-8')) if os.path.exists('pinyin_fix_han.json') else {}
+for w in words:
+    if w['han'] in VI_FIX_HAN:
+        w['vi'] = VI_FIX_HAN[w['han']]
+    if w['han'] in PY_FIX_HAN:          # chữ nhiều cách đọc: lấy cách đọc đúng với nghĩa trong sách
+        w['pinyin'] = PY_FIX_HAN[w['han']]
 rowmap = [r for _, r in merged]
 
 missing = [official[i] for i in range(len(official)) if i not in used]

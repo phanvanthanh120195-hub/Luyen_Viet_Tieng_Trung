@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { card, flashQueue, review } from '../lib/progress'
 import { meaning, type Word } from '../lib/words'
 import { LevelTag, Meaning, Speak } from './WordCard'
+import Examples from './Examples'
 
 type Dir = 'han' | 'vi'
 const BOX_LABEL = ['Mới', '1 ngày', '3 ngày', '1 tuần', '2 tuần', '1 tháng']
@@ -83,7 +84,8 @@ export default function Flashcards({ pool, onReview }: { pool: Word[]; onReview:
           <span className="hanzi sm">{w.han}</span>
           <span className="pinyin">{w.pinyin} <Speak text={w.han} /></span>
           <Meaning word={w} onChange={() => force(x => x + 1)} />
-          <span className="en">{w.en}</span>
+          {w.en && <span className="en">{w.en}</span>}
+          <Examples han={w.han} compact />
         </div>
       </div>
 

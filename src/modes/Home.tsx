@@ -43,6 +43,11 @@ export default function Home({ stats: s, levels, go }: { stats: Stats; levels: n
           <b>Gõ chữ Hán</b>
           <small>Bảng như Excel: đọc nghĩa, tự gõ chữ, Check True/False</small>
         </button>
+        <button className="mode-card" onClick={() => go('sent')}>
+          <span className="big">句</span>
+          <b>Luyện câu</b>
+          <small>Mỗi từ 2 câu mẫu: đọc tiếng Việt, gõ câu chữ Hán, Check True/False</small>
+        </button>
         <button className="mode-card" onClick={() => go('write')}>
           <span className="big">写</span>
           <b>Luyện viết chữ Hán</b>

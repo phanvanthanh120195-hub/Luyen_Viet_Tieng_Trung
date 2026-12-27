@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { recordAnswer } from '../lib/progress'
 import { checkHan, meaning, type Word } from '../lib/words'
 import { LevelTag, Speak } from './WordCard'
+import Examples from './Examples'
 
 /**
  * Gõ chữ Hán theo nghĩa — kiểu bảng Excel: STT · Giải thích · Từ mới (tự gõ) · Check True/False.
@@ -103,6 +104,7 @@ export default function Typing({ pool, onDone }: { pool: Word[]; onDone: () => v
                     <b className="han">{w.han}</b> <span className="pinyin">{w.pinyin}</span> <Speak text={w.han} />
                   </span>
                 )}
+                {show && <Examples han={w.han} compact />}
               </span>
               <span className="chk">
                 {st === 'true' && <span className="tf true">True</span>}

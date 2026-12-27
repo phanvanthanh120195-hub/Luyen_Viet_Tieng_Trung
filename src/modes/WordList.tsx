@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react'
 import { card, isWeak } from '../lib/progress'
 import { meaning, type Word } from '../lib/words'
 import { LevelTag, Meaning, Speak } from './WordCard'
+import Examples from './Examples'
 
 /** "nǐhǎo" → "nihao" để gõ pinyin không dấu vẫn tìm được */
 const plain = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').toLowerCase()
@@ -11,6 +12,7 @@ export default function WordList({ pool }: { pool: Word[] }) {
   const [q, setQ] = useState('')
   const [onlyCheck, setOnlyCheck] = useState(false)
   const [limit, setLimit] = useState(PAGE)
+  const [open, setOpen] = useState<string | null>(null)
   const list = useMemo(() => {
     const s = plain(q.trim())
     return pool.filter(w => (!onlyCheck || w.check) && (!s || w.han.includes(q.trim()) || plain(w.pinyin).replace(/\s/g, '').includes(s.replace(/\s/g, '')) || plain(meaning(w)).includes(s)))
@@ -37,6 +39,9 @@ export default function WordList({ pool }: { pool: Word[] }) {
               <span className="w-main">
                 <span className="pinyin">{w.pinyin} <Speak text={w.han} /></span>
                 <Meaning word={w} />
+                {open === w.han
+                  ? <Examples han={w.han} compact />
+                  : <button className="link-btn" onClick={() => setOpen(w.han)}>Xem câu ví dụ</button>}
               </span>
               <span className="w-side">
                 <LevelTag level={w.level} />

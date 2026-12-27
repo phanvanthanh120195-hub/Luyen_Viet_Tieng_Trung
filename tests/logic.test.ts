@@ -80,3 +80,25 @@ describe('gõ chữ Hán (so với đáp án)', () => {
     expect(W.checkHan('分之', { han: '…分之…' } as import('../src/lib/words').Word)).toBe(true)
   })
 })
+
+describe('luyện câu', () => {
+  it('chấm câu bỏ qua dấu câu/khoảng trắng; tô đúng chữ thiếu', async () => {
+    const S = await import('../src/lib/sentences')
+    expect(S.checkSentence('我爱我的妈妈', '我爱我的妈妈。')).toBe(true)
+    expect(S.checkSentence('我爱妈妈', '我爱我的妈妈。')).toBe(false)
+    const d = S.diffChars('我爱妈妈', '我爱我的妈妈。')
+    expect(d.filter(([, ok]) => !ok).map(([c]) => c).join('')).toBe('我的')
+  })
+  it('mỗi câu ví dụ chứa đúng từ của nó', async () => {
+    const S = await import('../src/lib/sentences')
+    const map = await S.loadSentences()
+    for (const [han, list] of Object.entries(map)) {
+      expect(list).toHaveLength(2)
+      for (const [zh, py, vi] of list) {
+        expect(zh).toContain(han.replace(/…/g, ''))
+        expect(py.length).toBeGreaterThan(0)
+        expect(vi.length).toBeGreaterThan(0)
+      }
+    }
+  })
+})
