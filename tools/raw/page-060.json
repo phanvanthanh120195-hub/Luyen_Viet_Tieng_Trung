@@ -1,0 +1,243 @@
+{
+"page": 60,
+"rows": [
+{
+"han": "戒指",
+"py": "iehr",
+"vi": "nhẫn",
+"lv": "HSk5",
+"score": 0.279
+},
+{
+"han": "借助",
+"py": "jiezhu",
+"vi": "nhờ vào, cậy vào",
+"lv": "HSK6",
+"score": 0.666
+},
+{
+"han": "节奏",
+"py": "jiézou",
+"vi": "nhịp điệu, tiết tấu",
+"lv": "HSK6",
+"score": 0.666
+},
+{
+"han": "激发",
+"py": "jifa",
+"vi": "kích thích",
+"lv": "HSK6",
+"score": 0.625
+},
+{
+"han": "及格",
+"py": "jigé",
+"vi": "hợp cách, đạt tiêu chuẩn",
+"lv": "HSK5",
+"score": 0.531
+},
+{
+"han": "急功近利",
+"py": "jigongjinli",
+"vi": "chỉ vì cái trước mắt",
+"lv": "HSK6",
+"score": 0.764
+},
+{
+"han": "机构",
+"py": "jigou",
+"vi": "cơ cấu, đơn vị, cơ cuan",
+"lv": "HSK6",
+"score": 0.629
+},
+{
+"han": "籍贯",
+"py": "jiguan",
+"vi": "cuê cuán",
+"lv": "HSK6",
+"score": 0.66
+},
+{
+"han": "机矣",
+"py": "jiguan",
+"vi": "cơ quan",
+"lv": "HSK6",
+"score": 0.541
+},
+{
+"han": "集合國",
+"py": "jihé",
+"vi": "tập hợp, tập trung",
+"lv": "HSK4",
+"score": 0.534
+},
+{
+"han": "几乎　",
+"py": "jihu",
+"vi": "hầu như, cơ hồ",
+"lv": "HSK3",
+"score": 0.456
+},
+{
+"han": "计划",
+"py": "jihua",
+"vi": "kế hoạch",
+"lv": "HSK4",
+"score": 0.665
+},
+{
+"han": "忌讳　",
+"py": "jihui",
+"vi": "kiêng ky",
+"lv": "HSK6",
+"score": 0.539
+},
+{
+"han": "机会",
+"py": "jihui",
+"vi": "cơ hội, cịp",
+"lv": "HSK3",
+"score": 0.662
+},
+{
+"han": "积极",
+"py": "",
+"vi": "tíc, cực, hăng hái",
+"lv": "HSK4",
+"score": 0.0
+},
+{
+"han": "即蒋",
+"py": "jijiang",
+"vi": "sắp tới",
+"lv": "HSK6",
+"score": 0.419
+},
+{
+"han": "计较",
+"py": "jjiao",
+"vi": "so bì, tính toán",
+"lv": "HSK6",
+"score": 0.666
+},
+{
+"han": "季节",
+"py": "ijié",
+"vi": "mùa, mùa khí hậu",
+"lv": "HSK3",
+"score": 0.586
+},
+{
+"han": "基金",
+"py": "jin",
+"vi": "cuỹ",
+"lv": "HSK6",
+"score": 0.51
+},
+{
+"han": "寂静",
+"py": "jijing",
+"vi": "vắng vè, trống trải",
+"lv": "HSK6",
+"score": 0.665
+},
+{
+"han": "急剧",
+"py": "jijuo",
+"vi": "cấp tốc, nhanh chóng",
+"lv": "HSK6",
+"score": 0.569
+},
+{
+"han": "季军。",
+"py": "jijunO",
+"vi": "hạng ba, huy chương đồng",
+"lv": "HSK6",
+"score": 0.646
+},
+{
+"han": "积累人",
+"py": "jilei",
+"vi": "tích lũy",
+"lv": "HSK4",
+"score": 0.657
+},
+{
+"han": "激励",
+"py": "jili",
+"vi": "khích lệ, khuyến khích",
+"lv": "HSK6",
+"score": 0.603
+},
+{
+"han": "激烈",
+"py": "jilie",
+"vi": "mãnh liệt",
+"lv": "HSK5",
+"score": 0.598
+},
+{
+"han": "机灵",
+"py": "jiling",
+"vi": "thông minh",
+"lv": "HSK6",
+"score": 0.602
+},
+{
+"han": "纪录",
+"py": "ilu",
+"vi": "ghi chép",
+"lv": "HSK5",
+"score": 0.607
+},
+{
+"han": "纪律",
+"py": "ili",
+"vi": "kỷ luật",
+"lv": "HSK5",
+"score": 0.449
+},
+{
+"han": "急忙",
+"py": "jimang",
+"vi": "vội vàng",
+"lv": "HSK5",
+"score": 0.65
+},
+{
+"han": "机密",
+"py": "jimi",
+"vi": "cơ mật, bí mật",
+"lv": "HSK6",
+"score": 0.631
+},
+{
+"han": "寂寞",
+"py": "jimo",
+"vi": "vắng vẻ, cô cơn",
+"lv": "HSK5",
+"score": 0.661
+},
+{
+"han": "近",
+"py": "jin",
+"vi": "gần",
+"lv": "HSK2",
+"score": 0.421
+},
+{
+"han": "进",
+"py": "in",
+"vi": "tiến,vào",
+"lv": "HSK2",
+"score": 0.499
+},
+{
+"han": "",
+"py": "",
+"vi": "Stat",
+"lv": "",
+"score": 0.0
+}
+]
+}

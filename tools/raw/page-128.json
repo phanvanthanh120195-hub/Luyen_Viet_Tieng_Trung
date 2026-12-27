@@ -1,0 +1,236 @@
+{
+"page": 128,
+"rows": [
+{
+"han": "新鲜",
+"py": "Xinxian",
+"vi": "tươi",
+"lv": "HSK3",
+"score": 0.644
+},
+{
+"han": "信心",
+"py": "xinxin",
+"vi": "niềm tin",
+"lv": "HSK4",
+"score": 0.575
+},
+{
+"han": "欣欣向荣",
+"py": "xinxinxiangrong",
+"vi": "chỉ sự phát triển tươi tốt, thịnh",
+"lv": "Hsk6",
+"score": 0.696
+},
+{
+"han": "心血。",
+"py": "xinxue",
+"vi": "tâm huyết, tâm sức",
+"lv": "HSK6",
+"score": 0.597
+},
+{
+"han": "心眼儿",
+"py": "xinyan er",
+"vi": "nội tâm, trong lòng",
+"lv": "HSK6",
+"score": 0.654
+},
+{
+"han": "信仰",
+"py": "xinyang",
+"vi": "tín ngưỡng",
+"lv": "HSK6",
+"score": 0.598
+},
+{
+"han": "新颖",
+"py": "xinying",
+"vi": "mới mẻ, mới lạ",
+"lv": "HSK6",
+"score": 0.607
+},
+{
+"han": "信用卡",
+"py": "xinyongka",
+"vi": "thẻ tin dụng",
+"lv": "HSK4",
+"score": 0.632
+},
+{
+"han": "信誉",
+"py": "xinyu",
+"vi": "danh dự và lòng tín nghĩa",
+"lv": "HSK6",
+"score": 0.613
+},
+{
+"han": "心脏",
+"py": "xinzang",
+"vi": "tim",
+"lv": "HSK5",
+"score": 0.66
+},
+{
+"han": "胸",
+"py": "xiong",
+"vi": "ngực",
+"lv": "HSK5",
+"score": 0.463
+},
+{
+"han": "兄弟",
+"py": "xiongdi",
+"vi": "anh em trai",
+"lv": "HSK5",
+"score": 0.602
+},
+{
+"han": "区恶",
+"py": "xiong'é",
+"vi": "hung đữ",
+"lv": "HSK6",
+"score": 0.503
+},
+{
+"han": "雄厚",
+"py": "xionghou",
+"vi": "hùng hậu",
+"lv": "HSK6",
+"score": 0.666
+},
+{
+"han": "胸怀",
+"py": "xionghuai",
+"vi": "mang trong lòng",
+"lv": "HSK6",
+"score": 0.636
+},
+{
+"han": "熊猫",
+"py": "xiongmao",
+"vi": "gấu trúc",
+"lv": "HSK3",
+"score": 0.541
+},
+{
+"han": "凶手麺",
+"py": "xiongshou",
+"vi": "hung thủ, kẻ giết người",
+"lv": "HSK6",
+"score": 0.355
+},
+{
+"han": "胸膛",
+"py": "xiongtang",
+"vi": "ngực",
+"lv": "HSK6",
+"score": 0.649
+},
+{
+"han": "雄伟",
+"py": "xiongwéi",
+"vi": "hùng vĩ",
+"lv": "HSK5",
+"score": 0.663
+},
+{
+"han": "吸取",
+"py": "xiqu。",
+"vi": "rút ra",
+"lv": "HSK6",
+"score": 0.647
+},
+{
+"han": "昔日。",
+"py": "xiriO",
+"vi": "trước kia",
+"lv": "HSK6",
+"score": 0.565
+},
+{
+"han": "牺牲人",
+"py": "xishéng",
+"vi": "hy sinh",
+"lv": "HSK6",
+"score": 0.62
+},
+{
+"han": "吸收",
+"py": "xishou",
+"vi": "hấp thụ",
+"lv": "HSK5",
+"score": 0.664
+},
+{
+"han": "洗手间",
+"py": "xishoujian",
+"vi": "nhà về sinh",
+"lv": "HSK3",
+"score": 0.551
+},
+{
+"han": "习俗",
+"py": "xisu",
+"vi": "tập tục",
+"lv": "HSK6",
+"score": 0.664
+},
+{
+"han": "系统",
+"py": "xitong",
+"vi": "hệ thống",
+"lv": "HSK5",
+"score": 0.658
+},
+{
+"han": "绣",
+"py": "xiu",
+"vi": "thêu",
+"lv": "HSK6",
+"score": 0.458
+},
+{
+"han": "修",
+"py": "xiu",
+"vi": "sửa chữa, tu hành, xây cắp",
+"lv": "HSK4",
+"score": 0.441
+},
+{
+"han": "羞耻",
+"py": "xiuchi",
+"vi": "xấu hổ",
+"lv": "HSK6",
+"score": 0.647
+},
+{
+"han": "修复",
+"py": "xiufu",
+"vi": "sửa",
+"lv": "HSK6",
+"score": 0.547
+},
+{
+"han": "修改",
+"py": "xiugai",
+"vi": "sửa đổi",
+"lv": "HSK5",
+"score": 0.501
+},
+{
+"han": "修建",
+"py": "xiujian",
+"vi": "xây dựng",
+"lv": "HSK6",
+"score": 0.556
+},
+{
+"han": "",
+"py": "",
+"vi": "Stat",
+"lv": "",
+"score": 0.0
+}
+]
+}

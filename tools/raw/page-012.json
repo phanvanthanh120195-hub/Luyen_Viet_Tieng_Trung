@@ -1,0 +1,243 @@
+{
+"page": 12,
+"rows": [
+{
+"han": "不然",
+"py": "barin",
+"vi": "nếu không thì",
+"lv": "HSk5",
+"score": 0.564
+},
+{
+"han": "不如",
+"py": "buru",
+"vi": "không bằng",
+"lv": "HSK5",
+"score": 0.509
+},
+{
+"han": "哺乳",
+"py": "büru",
+"vi": "Nuôi bằng sữa mẹ",
+"lv": "HSK6",
+"score": 0.65
+},
+{
+"han": "不时　",
+"py": "bushi",
+"vi": "đôi khi, thỉnh thoảng",
+"lv": "HSK6",
+"score": 0.475
+},
+{
+"han": "部署",
+"py": "bushu",
+"vi": "sắp xếp, bố trí",
+"lv": "HSK6",
+"score": 0.601
+},
+{
+"han": "补贴",
+"py": "butie",
+"vi": "tiền trợ cấp",
+"lv": "HSK6",
+"score": 0.502
+},
+{
+"han": "部位　",
+"py": "buwei",
+"vi": "bộ vị, vị trí",
+"lv": "HSK6",
+"score": 0.56
+},
+{
+"han": "不惜",
+"py": "buxi",
+"vi": "ngần ngại, không tiếc",
+"lv": "HSK6",
+"score": 0.529
+},
+{
+"han": "不屑一顾",
+"py": "buxié yi gu",
+"vi": "Không đáng xem",
+"lv": "HSK6",
+"score": 0.757
+},
+{
+"han": "不要紧",
+"py": "buyaojin",
+"vi": "không sao đâu",
+"lv": "HSK5",
+"score": 0.593
+},
+{
+"han": "不由得",
+"py": "buyoude",
+"vi": "Không được, đàn, phải",
+"lv": "HSK6",
+"score": 0.609
+},
+{
+"han": "不择手段",
+"py": "buzéshouduan",
+"vi": "không từ thủ coan",
+"lv": "HSK6",
+"score": 0.706
+},
+{
+"han": "布置",
+"py": "buzhi",
+"vi": "sắp xếp",
+"lv": "HSK6",
+"score": 0.589
+},
+{
+"han": "不止，",
+"py": "buzhi",
+"vi": "không ngớt, không cứt",
+"lv": "HSK6",
+"score": 0.484
+},
+{
+"han": "步骤",
+"py": "buzhou",
+"vi": "bước đi, trình tự",
+"lv": "HSK5",
+"score": 0.602
+},
+{
+"han": "捕捉",
+"py": "büzhuo",
+"vi": "bắt, tổm, chụ,",
+"lv": "HSK6",
+"score": 0.662
+},
+{
+"han": "不足",
+"py": "buzu",
+"vi": "không đủ",
+"lv": "HSK5",
+"score": 0.526
+},
+{
+"han": "擦",
+"py": "ca",
+"vi": "lau chùi, chà, cọ",
+"lv": "HSK4",
+"score": 0.497
+},
+{
+"han": "才",
+"py": "cai",
+"vi": "mới ( cộng tác ciễn ra muộn)",
+"lv": "HSK3",
+"score": 0.432
+},
+{
+"han": "菜",
+"py": "cai",
+"vi": "món ăn, thức ăn",
+"lv": "HSK1",
+"score": 0.496
+},
+{
+"han": "踩",
+"py": "cai O",
+"vi": "giẫm, cậm, đạp",
+"lv": "HSK5",
+"score": 0.5
+},
+{
+"han": "猜。",
+"py": "caiO",
+"vi": "đoán",
+"lv": "HSK4",
+"score": 0.531
+},
+{
+"han": "财产　人",
+"py": "caichan",
+"vi": "tài sản",
+"lv": "HSK5",
+"score": 0.521
+},
+{
+"han": "菜单",
+"py": "caidan",
+"vi": "thực đơn",
+"lv": "HSK3",
+"score": 0.659
+},
+{
+"han": "采访",
+"py": "caifang",
+"vi": "săn tin, phỏng vấn",
+"lv": "HSK5",
+"score": 0.542
+},
+{
+"han": "裁缝",
+"py": "caiféng",
+"vi": "may vá",
+"lv": "HSK6",
+"score": 0.642
+},
+{
+"han": "财富",
+"py": "caifu",
+"vi": "sự giàu có",
+"lv": "HSK6",
+"score": 0.575
+},
+{
+"han": "才干",
+"py": "caigan",
+"vi": "năng lực, tài cán",
+"lv": "HSK6",
+"score": 0.536
+},
+{
+"han": "采购",
+"py": "caigou",
+"vi": "mua, thu mua",
+"lv": "HSK6",
+"score": 0.567
+},
+{
+"han": "彩虹電",
+"py": "caihong",
+"vi": "cầu vồng",
+"lv": "HSK5",
+"score": 0.543
+},
+{
+"han": "采集",
+"py": "caiji",
+"vi": "sưu tập",
+"lv": "HSK6",
+"score": 0.557
+},
+{
+"han": "材料",
+"py": "cailiao",
+"vi": "vật liệu, tư liệu",
+"lv": "HSK4",
+"score": 0.537
+},
+{
+"han": "采纳",
+"py": "caina",
+"vi": "tiếp nhận, tiếp thu",
+"lv": "HSK6",
+"score": 0.595
+},
+{
+"han": "",
+"py": "",
+"vi": "Stat",
+"lv": "",
+"score": 0.0
+}
+]
+}

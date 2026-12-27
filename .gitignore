@@ -1,0 +1,16 @@
+node_modules
+dist
+public/strokes
+*.log
+# công cụ OCR
+tools/.venv
+tools/__pycache__
+tools/_*.png
+# file trung gian của build_data.py (tạo lại mỗi lần chạy)
+tools/flagged.json
+tools/unmatched.json
+tools/bad_vi.json
+tools/bad_vi_rest.json
+tools/review2.json
+tools/rowmap.json
+tools/sample.json

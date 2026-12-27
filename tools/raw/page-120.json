@@ -1,0 +1,236 @@
+{
+"page": 120,
+"rows": [
+{
+"han": "卧室",
+"py": "woshi",
+"vi": "phòng ngủ",
+"lv": "Hsk5",
+"score": 0.604
+},
+{
+"han": "握手",
+"py": "woshou",
+"vi": "năm tay, bắt tay",
+"lv": "HSK4",
+"score": 0.664
+},
+{
+"han": "无藍",
+"py": "wu",
+"vi": "không có",
+"lv": "HSK4",
+"score": 0.394
+},
+{
+"han": "勿",
+"py": "wui",
+"vi": "dừng",
+"lv": "HSK6",
+"score": 0.436
+},
+{
+"han": "雾",
+"py": "wui",
+"vi": "sương mù",
+"lv": "HSK5",
+"score": 0.433
+},
+{
+"han": "五",
+"py": "wu",
+"vi": "năm",
+"lv": "HSK1",
+"score": 0.462
+},
+{
+"han": "无可奉告",
+"py": "wu ké fenggao",
+"vi": "không có gì để nói, thưa, bẩm",
+"lv": "HSK6",
+"score": 0.757
+},
+{
+"han": "无忧无虑",
+"py": "wu you wu li",
+"vi": "không lo lắng",
+"lv": "HSK6",
+"score": 0.778
+},
+{
+"han": "无比電",
+"py": "wubi",
+"vi": "không ai bằng",
+"lv": "HSK6",
+"score": 0.528
+},
+{
+"han": "务必",
+"py": "wubi",
+"vi": "át phải, nhất thiết phải, cốt phải",
+"lv": "HSK6",
+"score": 0.605
+},
+{
+"han": "误差",
+"py": "wucha",
+"vi": "Lỗi",
+"lv": "HSK6",
+"score": 0.645
+},
+{
+"han": "无偿　",
+"py": "wuchang",
+"vi": "không trả giá, không hoàn lại",
+"lv": "HSK6",
+"score": 0.542
+},
+{
+"han": "无耻",
+"py": "wuchi",
+"vi": "không xấu hỗ",
+"lv": "HSK6",
+"score": 0.651
+},
+{
+"han": "无从　",
+"py": "wucong",
+"vi": "không biết từ câu",
+"lv": "HSK6",
+"score": 0.555
+},
+{
+"han": "舞蹈",
+"py": "wudao",
+"vi": "nhảy múa, khiêu vũ",
+"lv": "HSK6",
+"score": 0.664
+},
+{
+"han": "无动于裹",
+"py": "widongyizhong",
+"vi": "thờ thờ, ở, làm thình, không chút động",
+"lv": "Hsk6",
+"score": 0.719
+},
+{
+"han": "无菲　",
+"py": "wufei",
+"vi": "chi, chẳng qua, không ngoài",
+"lv": "HSK6",
+"score": 0.44
+},
+{
+"han": "乌黑",
+"py": "wuhei",
+"vi": "đen thui",
+"lv": "HSK6",
+"score": 0.644
+},
+{
+"han": "误会",
+"py": "wihui",
+"vi": "hiểu nhầm",
+"lv": "HSK4",
+"score": 0.666
+},
+{
+"han": "误解",
+"py": "wujié。",
+"vi": "hiểu lầm",
+"lv": "HSK6",
+"score": 0.666
+},
+{
+"han": "无精打采。",
+"py": "wujingdacai",
+"vi": "phờ phạc, mặt ủ mayd chau,rũ rượi",
+"lv": "HSK6",
+"score": 0.793
+},
+{
+"han": "无可奈何人",
+"py": "wukénaihé",
+"vi": "cành chịu, không biết làm thế nào",
+"lv": "HSK6",
+"score": 0.802
+},
+{
+"han": "无赖電",
+"py": "wilai",
+"vi": "tên vô lại, kẻ du côn",
+"lv": "HSK6",
+"score": 0.532
+},
+{
+"han": "物理",
+"py": "wuli",
+"vi": "vật lý",
+"lv": "HSK5",
+"score": 0.654
+},
+{
+"han": "无聊•",
+"py": "wuliao",
+"vi": "nhạt nhẽo, vô vị",
+"lv": "HSK4",
+"score": 0.524
+},
+{
+"han": "无理取闹",
+"py": "wiliqunao",
+"vi": "gây sự vô có",
+"lv": "HSK6",
+"score": 0.782
+},
+{
+"han": "无论",
+"py": "wulun",
+"vi": "bất luận",
+"lv": "HSK4",
+"score": 0.651
+},
+{
+"han": "物美价廉",
+"py": "wuméi jia lian",
+"vi": "giá rẻ hàng tốt",
+"lv": "HSK6",
+"score": 0.795
+},
+{
+"han": "污蔑",
+"py": "wimie",
+"vi": "phi báng",
+"lv": "HSK6",
+"score": 0.552
+},
+{
+"han": "无奈電",
+"py": "winai",
+"vi": "đành chịu, không biết phải làm sao",
+"lv": "HSK5",
+"score": 0.514
+},
+{
+"han": "无能为力",
+"py": "wunéngweéili",
+"vi": "bất lực",
+"lv": "HSK6",
+"score": 0.779
+},
+{
+"han": "武器",
+"py": "wuqi",
+"vi": "vũ khí",
+"lv": "HSK5",
+"score": 0.666
+},
+{
+"han": "",
+"py": "",
+"vi": "Stat",
+"lv": "",
+"score": 0.0
+}
+]
+}

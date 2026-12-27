@@ -1,0 +1,243 @@
+{
+"page": 123,
+"rows": [
+{
+"han": "橡皮",
+"py": "Xxianepi",
+"vi": "cục tẩy",
+"lv": "HSk5",
+"score": 0.628
+},
+{
+"han": "象棋",
+"py": "xiangqi",
+"vi": "cờ tướng",
+"lv": "HSK5",
+"score": 0.565
+},
+{
+"han": "镶嵌",
+"py": "xiangqian",
+"vi": "khảm",
+"lv": "HSK6",
+"score": 0.666
+},
+{
+"han": "享受",
+"py": "xiangshou",
+"vi": "hưởng thụ",
+"lv": "HSK5",
+"score": 0.648
+},
+{
+"han": "相似",
+"py": "xiangsi",
+"vi": "giống",
+"lv": "HSK5",
+"score": 0.663
+},
+{
+"han": "相同",
+"py": "xiangtong",
+"vi": "giống nhau, tương đồng",
+"lv": "HSK3",
+"score": 0.663
+},
+{
+"han": "向往",
+"py": "xiangwang",
+"vi": "hướng về",
+"lv": "HSK6",
+"score": 0.622
+},
+{
+"han": "详细",
+"py": "xiangxi",
+"vi": "kỹ càng, tỉ mỉ",
+"lv": "HSK4",
+"score": 0.665
+},
+{
+"han": "想象　",
+"py": "xiangxiang",
+"vi": "tưởng tượng",
+"lv": "HSK5",
+"score": 0.541
+},
+{
+"han": "相信",
+"py": "xiangxin",
+"vi": "tin, tin tưởng",
+"lv": "HSK3",
+"score": 0.665
+},
+{
+"han": "响应",
+"py": "xiangying",
+"vi": "trả lời, đáp ứng",
+"lv": "HSK6",
+"score": 0.666
+},
+{
+"han": "相应",
+"py": "xiangying",
+"vi": "tương ứng",
+"lv": "HSK6",
+"score": 0.664
+},
+{
+"han": "乡镇",
+"py": "xiangzhen",
+"vi": "làng và thị trấn",
+"lv": "HSK6",
+"score": 0.511
+},
+{
+"han": "象征　",
+"py": "xiangzheng",
+"vi": "tượng trựng",
+"lv": "HSK5",
+"score": 0.511
+},
+{
+"han": "陷害",
+"py": "xianhai",
+"vi": "hãm hại",
+"lv": "HSK6",
+"score": 0.662
+},
+{
+"han": "闲话",
+"py": "xianhua",
+"vi": "ngôi lễ đôi mách",
+"lv": "HSK6",
+"score": 0.665
+},
+{
+"han": "贤惠",
+"py": "xianhui",
+"vi": "chức hạn....",
+"lv": "HSK6",
+"score": 0.663
+},
+{
+"han": "衔接",
+"py": "xianjié",
+"vi": "gắn liền, nối tiếp",
+"lv": "HSK6",
+"score": 0.597
+},
+{
+"han": "现金",
+"py": "xianjin ",
+"vi": "tiền mặt",
+"lv": "HSK5",
+"score": 0.524
+},
+{
+"han": "先进",
+"py": "xianjin",
+"vi": "tiên tiến",
+"lv": "HSK6",
+"score": 0.661
+},
+{
+"han": "鲜明",
+"py": "xianming",
+"vi": "tươi sáng",
+"lv": "HSK6",
+"score": 0.656
+},
+{
+"han": "羡慕。",
+"py": "xianmu",
+"vi": "ngưỡng mộ, ghen tị",
+"lv": "HSK4",
+"score": 0.675
+},
+{
+"han": "掀起人",
+"py": "xianqi",
+"vi": "vén, mở",
+"lv": "HSK6",
+"score": 0.642
+},
+{
+"han": "先前",
+"py": "xianqian",
+"vi": "trước, trước kia",
+"lv": "HSK6",
+"score": 0.663
+},
+{
+"han": "显然",
+"py": "xianran",
+"vi": "hiển nhiên, rõ ràng, cễ nhận thấy",
+"lv": "HSK5",
+"score": 0.573
+},
+{
+"han": "陷入",
+"py": "xianru",
+"vi": "rơi vào",
+"lv": "HSK6",
+"score": 0.543
+},
+{
+"han": "先生",
+"py": "xiansheng",
+"vi": "thầy, ngài, tiên sinh",
+"lv": "HSK1",
+"score": 0.66
+},
+{
+"han": "现实　",
+"py": "xianshi",
+"vi": "thực tế",
+"lv": "HSK5",
+"score": 0.448
+},
+{
+"han": "显示",
+"py": "xianshi",
+"vi": "hiển thị, trưng bày",
+"lv": "HSK5",
+"score": 0.576
+},
+{
+"han": "线索",
+"py": "xiansuo",
+"vi": "đầu mối, manh mối",
+"lv": "HSK6",
+"score": 0.666
+},
+{
+"han": "纤维",
+"py": "xianwéi",
+"vi": "sợi",
+"lv": "HSK6",
+"score": 0.51
+},
+{
+"han": "现象",
+"py": "xianxiang",
+"vi": "hiện tượng",
+"lv": "HSK5",
+"score": 0.665
+},
+{
+"han": "鲜艳",
+"py": "xianyan",
+"vi": "hiển nhiên, rõ ràng",
+"lv": "HSK5",
+"score": 0.529
+},
+{
+"han": "",
+"py": "",
+"vi": "Stat",
+"lv": "",
+"score": 0.0
+}
+]
+}

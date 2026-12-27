@@ -1,0 +1,229 @@
+{
+"page": 51,
+"rows": [
+{
+"han": "黄金",
+"py": "huangin",
+"vi": "vàng",
+"lv": "HSk5",
+"score": 0.58
+},
+{
+"han": "荒凉",
+"py": "huangliang",
+"vi": "hoang vu, hoang vắng",
+"lv": "HSK6",
+"score": 0.662
+},
+{
+"han": "慌忙",
+"py": "huangmang",
+"vi": "vội vàng, lật ciật",
+"lv": "HSK6",
+"score": 0.661
+},
+{
+"han": "荒谬",
+"py": "huangmiü",
+"vi": "sai lầm, vô lý, hoang cường",
+"lv": "HSK6",
+"score": 0.663
+},
+{
+"han": "恍然大悟",
+"py": "huangrandawu",
+"vi": "bỗng nhiên tỉnh ngộ",
+"lv": "HSK6",
+"score": 0.756
+},
+{
+"han": "荒唐",
+"py": "huangtang",
+"vi": "hoang đường, vô lý",
+"lv": "HSK6",
+"score": 0.665
+},
+{
+"han": "慌张",
+"py": "huangzhang",
+"vi": "hoang mang, rối loạn",
+"lv": "HSK5",
+"score": 0.666
+},
+{
+"han": "缓和",
+"py": "huanhé",
+"vi": "xoa cịu, hòa dịu",
+"lv": "HSK6",
+"score": 0.665
+},
+{
+"han": "环节",
+"py": "huanjié",
+"vi": "mắt xích, phân coạn, đốt, mấu",
+"lv": "HSK6",
+"score": 0.561
+},
+{
+"han": "缓解",
+"py": "huanjié",
+"vi": "xoa cịu, làm dịu",
+"lv": "HSK5",
+"score": 0.663
+},
+{
+"han": "环境",
+"py": "huanjing",
+"vi": "môi trường, hoàn cản",
+"lv": "HSK3",
+"score": 0.665
+},
+{
+"han": "欢乐歡",
+"py": "huanle",
+"vi": "sự vui mừng",
+"lv": "HSK6",
+"score": 0.52
+},
+{
+"han": "幻想",
+"py": "huanxiang",
+"vi": "ảo tưởng",
+"lv": "HSK5",
+"score": 0.666
+},
+{
+"han": "欢迎",
+"py": "huanying",
+"vi": "đón chào, hoan nghênh",
+"lv": "HSK2",
+"score": 0.666
+},
+{
+"han": "还原",
+"py": "huanyuan",
+"vi": "trở về trạng thái cũ",
+"lv": "HSK6",
+"score": 0.663
+},
+{
+"han": "患者　",
+"py": "huanzhé",
+"vi": "người bị bệnh",
+"lv": "HSK6",
+"score": 0.561
+},
+{
+"han": "华侨",
+"py": "huaqiao",
+"vi": "hoa kiều",
+"lv": "HSK6",
+"score": 0.59
+},
+{
+"han": "花生",
+"py": "huashéng",
+"vi": "củ lạc",
+"lv": "HSK5",
+"score": 0.666
+},
+{
+"han": "国的深是",
+"py": "Ha",
+"vi": "xã rin thiệm chân, về với vô ích,",
+"lv": "HSKe",
+"score": 0.121
+},
+{
+"han": "化石。",
+"py": "huashiO",
+"vi": "hóa thạch",
+"lv": "HSK6",
+"score": 0.657
+},
+{
+"han": "话题人",
+"py": "huati",
+"vi": "chủ đề",
+"lv": "HSK5",
+"score": 0.711
+},
+{
+"han": "话筒　",
+"py": "huatong",
+"vi": "microphone",
+"lv": "HSK6",
+"score": 0.461
+},
+{
+"han": "化学",
+"py": "huaxué",
+"vi": "hóa học",
+"lv": "HSK5",
+"score": 0.646
+},
+{
+"han": "化验",
+"py": "huayan",
+"vi": "hóa nghiệm",
+"lv": "HSK6",
+"score": 0.625
+},
+{
+"han": "华裔",
+"py": "huayi",
+"vi": "Trung quốc và vùng lân cận",
+"lv": "HSK5",
+"score": 0.623
+},
+{
+"han": "花园",
+"py": "huayuan",
+"vi": "hoa viên",
+"lv": "HSK3",
+"score": 0.518
+},
+{
+"han": "化妆",
+"py": "huazhuang",
+"vi": "trang điểm",
+"lv": "HSK6",
+"score": 0.569
+},
+{
+"han": "湖泊",
+"py": "hubo",
+"vi": "ao hồ",
+"lv": "HSK6",
+"score": 0.665
+},
+{
+"han": "蝴蝶",
+"py": "hudié",
+"vi": "bươm bướm, con bướm",
+"lv": "HSK5",
+"score": 0.665
+},
+{
+"han": "回",
+"py": "hui",
+"vi": "lần, về, quay lại",
+"lv": "HSK1",
+"score": 0.477
+},
+{
+"han": "会",
+"py": "hui",
+"vi": "hội, hợp",
+"lv": "HSK1",
+"score": 0.377
+},
+{
+"han": "",
+"py": "",
+"vi": "Stat",
+"lv": "",
+"score": 0.0
+}
+]
+}

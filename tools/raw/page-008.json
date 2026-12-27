@@ -1,0 +1,236 @@
+{
+"page": 8,
+"rows": [
+{
+"han": "贬义",
+"py": "bianyi",
+"vi": "nghĩa xấu",
+"lv": "Hsk6",
+"score": 0.598
+},
+{
+"han": "便于",
+"py": "bianyu",
+"vi": "tiện bề, tiện việc, tiện cho",
+"lv": "HSK6",
+"score": 0.661
+},
+{
+"han": "边缘",
+"py": "bianyuan",
+"vi": "xã giáp danh, giáp với, vùng ven biên",
+"lv": "Hsk6",
+"score": 0.634
+},
+{
+"han": "辩证",
+"py": "bianzheng",
+"vi": "biện chứng",
+"lv": "HSK6",
+"score": 0.665
+},
+{
+"han": "变质",
+"py": "bianzhi",
+"vi": "biến chất, hư hỏng",
+"lv": "HSK6",
+"score": 0.628
+},
+{
+"han": "编织",
+"py": "bianzhi",
+"vi": "bện, đan, tết",
+"lv": "HSK6",
+"score": 0.666
+},
+{
+"han": "辫子",
+"py": "bianzi",
+"vi": "bím tóc",
+"lv": "HSK6",
+"score": 0.543
+},
+{
+"han": "标本",
+"py": "biaobén",
+"vi": "mẫu, tiêu bản",
+"lv": "HSK6",
+"score": 0.665
+},
+{
+"han": "表达",
+"py": "biaoda",
+"vi": "biểu đạt, ciễn tả",
+"lv": "HSK4",
+"score": 0.616
+},
+{
+"han": "标点　",
+"py": "biaodian",
+"vi": "chấm câu",
+"lv": "HSK5",
+"score": 0.452
+},
+{
+"han": "表格",
+"py": "biaogé",
+"vi": "bảng, bảng biểu",
+"lv": "HSK4",
+"score": 0.564
+},
+{
+"han": "表格",
+"py": "biaogé",
+"vi": "bảng biểu, bản khai",
+"lv": "HSK5",
+"score": 0.564
+},
+{
+"han": "标记",
+"py": "biaoji",
+"vi": "cấu",
+"lv": "HSK6",
+"score": 0.546
+},
+{
+"han": "表决",
+"py": "biaojué",
+"vi": "biểu cuyết, bầu",
+"lv": "HSK6",
+"score": 0.55
+},
+{
+"han": "表面饸饹",
+"py": "biaomian",
+"vi": "mặt ngoài, bề ngoài",
+"lv": "HSK5",
+"score": 0.506
+},
+{
+"han": "表明",
+"py": "biaoming",
+"vi": "tỏ rõ,chứng tỏ",
+"lv": "HSK5",
+"score": 0.569
+},
+{
+"han": "表情",
+"py": "biaoqing",
+"vi": "nét mặt, vẻ mặt",
+"lv": "HSK5",
+"score": 0.578
+},
+{
+"han": "升",
+"py": "biaoshéng",
+"vi": "bay lên",
+"lv": "HSK6",
+"score": 0.5
+},
+{
+"han": "表示",
+"py": "biaoshi",
+"vi": "biểu thị, bày tỏ",
+"lv": "HSK3",
+"score": 0.588
+},
+{
+"han": "表示",
+"py": "biaoshi",
+"vi": "biểu thị",
+"lv": "HSK5",
+"score": 0.593
+},
+{
+"han": "表态。",
+"py": "biaotai",
+"vi": "bày tỏ thái cộ",
+"lv": "HSK6",
+"score": 0.658
+},
+{
+"han": "标题人",
+"py": "biaoti",
+"vi": "tiêu đề",
+"lv": "HSK6",
+"score": 0.675
+},
+{
+"han": "表现",
+"py": "biaoxian",
+"vi": "biểu hiện",
+"lv": "HSK5",
+"score": 0.626
+},
+{
+"han": "表演",
+"py": "biaoyan",
+"vi": "biểu ciễn",
+"lv": "HSK3",
+"score": 0.549
+},
+{
+"han": "表演",
+"py": "biaoyan",
+"vi": "biểu ciễn",
+"lv": "HSK5",
+"score": 0.549
+},
+{
+"han": "表扬",
+"py": "biaoyang",
+"vi": "tuyên clương, khen ngợi",
+"lv": "HSK4",
+"score": 0.578
+},
+{
+"han": "表扬",
+"py": "biaoyang",
+"vi": "khen ngợi",
+"lv": "HSK5",
+"score": 0.561
+},
+{
+"han": "表彰",
+"py": "biaozhang",
+"vi": "khen ngợi",
+"lv": "HSK6",
+"score": 0.607
+},
+{
+"han": "标志",
+"py": "biaozhi",
+"vi": "cột mốc, ký hiệu",
+"lv": "HSK5",
+"score": 0.666
+},
+{
+"han": "标准",
+"py": "biaozhun",
+"vi": "tiêu chuẩn",
+"lv": "HSK4",
+"score": 0.656
+},
+{
+"han": "弊病",
+"py": "bibing",
+"vi": "tệ nạn, tai hại, sai lầm",
+"lv": "HSK6",
+"score": 0.651
+},
+{
+"han": "彼此",
+"py": "bici",
+"vi": "lẫn nhau",
+"lv": "HSK5",
+"score": 0.639
+},
+{
+"han": "",
+"py": "",
+"vi": "Stat",
+"lv": "",
+"score": 0.0
+}
+]
+}

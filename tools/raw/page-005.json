@@ -1,0 +1,236 @@
+{
+"page": 5,
+"rows": [
+{
+"han": "爆发",
+"py": "baoa",
+"vi": "bùng nổ, bộc phát",
+"lv": "Hsk6",
+"score": 0.562
+},
+{
+"han": "报复時",
+"py": "baofu",
+"vi": "trả thù",
+"lv": "HSK6",
+"score": 0.526
+},
+{
+"han": "抱负",
+"py": "baofu",
+"vi": "tham vọng, hoài bão",
+"lv": "HSK6",
+"score": 0.665
+},
+{
+"han": "包茯",
+"py": "baofu",
+"vi": "gánh nặng",
+"lv": "HSK6",
+"score": 0.388
+},
+{
+"han": "报告",
+"py": "baogao",
+"vi": "báo cáo",
+"lv": "HSK5",
+"score": 0.665
+},
+{
+"han": "保管",
+"py": "baoguan",
+"vi": "bảo cuản",
+"lv": "HSK6",
+"score": 0.64
+},
+{
+"han": "宝贵",
+"py": "baogui",
+"vi": "quý giá",
+"lv": "HSK5",
+"score": 0.646
+},
+{
+"han": "包裹",
+"py": "baoguo",
+"vi": "bọc, gói",
+"lv": "HSK5",
+"score": 0.644
+},
+{
+"han": "包含",
+"py": "baohan",
+"vi": "chứa, bao gồm",
+"lv": "HSK5",
+"score": 0.635
+},
+{
+"han": "饱和饸",
+"py": "baohé",
+"vi": "bão hòa, no, chán ngấy",
+"lv": "HSK6",
+"score": 0.523
+},
+{
+"han": "保护",
+"py": "baohu",
+"vi": "bảo vệ, giữ gìn",
+"lv": "HSK4",
+"score": 0.652
+},
+{
+"han": "饱经沧桑",
+"py": "baojingcangsang",
+"vi": "thế sự xoay vần, bãi bể nương câu",
+"lv": "HSK6",
+"score": 0.794
+},
+{
+"han": "包括",
+"py": "baokuo",
+"vi": "bao gồm",
+"lv": "HSK4",
+"score": 0.647
+},
+{
+"han": "暴力",
+"py": "baoli",
+"vi": "bạo lực",
+"lv": "HSK6",
+"score": 0.6
+},
+{
+"han": "保留",
+"py": "baoliu",
+"vi": "giữ nguyên, bảo tồn",
+"lv": "HSK5",
+"score": 0.659
+},
+{
+"han": "暴露",
+"py": "baolu",
+"vi": "Lộ ra",
+"lv": "HSK6",
+"score": 0.562
+},
+{
+"han": "保密",
+"py": "baomi^",
+"vi": "bảo mật",
+"lv": "HSK6",
+"score": 0.627
+},
+{
+"han": "报名",
+"py": "baoming",
+"vi": "báo danh, đăng kí",
+"lv": "HSK4",
+"score": 0.666
+},
+{
+"han": "保姆",
+"py": "baomi",
+"vi": "bảo mẫu, cô giúp việc",
+"lv": "HSK6",
+"score": 0.666
+},
+{
+"han": "抱歉",
+"py": "baoqian",
+"vi": "xin lỗi",
+"lv": "HSK4",
+"score": 0.637
+},
+{
+"han": "报社",
+"py": "baoshe",
+"vi": "tòa soạn, tòa báo",
+"lv": "HSK6",
+"score": 0.664
+},
+{
+"han": "保守　",
+"py": "baoshou",
+"vi": "bảo thủ",
+"lv": "HSK6",
+"score": 0.518
+},
+{
+"han": "保卫〈",
+"py": "baowei",
+"vi": "bảo vệ, ủng hộ",
+"lv": "HSK6",
+"score": 0.598
+},
+{
+"han": "包围",
+"py": "baowéi",
+"vi": "bao vây",
+"lv": "HSK6",
+"score": 0.629
+},
+{
+"han": "保险",
+"py": "baoxian",
+"vi": "bảo hiểm",
+"lv": "HSK5",
+"score": 0.662
+},
+{
+"han": "报销",
+"py": "baoxiao",
+"vi": "thanh toán chi phí",
+"lv": "HSK6",
+"score": 0.666
+},
+{
+"han": "保养",
+"py": "baoyang",
+"vi": "bảo trì, bảo cưỡng",
+"lv": "HSK6",
+"score": 0.634
+},
+{
+"han": "抱怨",
+"py": "baoyuan",
+"vi": "oán hận, phàn nàn",
+"lv": "HSK6",
+"score": 0.651
+},
+{
+"han": "爆炸",
+"py": "baozha",
+"vi": "nổ, làm nổ tung, phá (mìn)",
+"lv": "HSK6",
+"score": 0.666
+},
+{
+"han": "保障",
+"py": "baozhang",
+"vi": "đảm bảo, bảo hộ",
+"lv": "HSK6",
+"score": 0.662
+},
+{
+"han": "保证",
+"py": "baozheng",
+"vi": "đảm bảo",
+"lv": "HSK4",
+"score": 0.648
+},
+{
+"han": "报纸",
+"py": "baozhi",
+"vi": "báo",
+"lv": "HSK2",
+"score": 0.666
+},
+{
+"han": "保重",
+"py": "baozhong",
+"vi": "bảo trọng, cần thận",
+"lv": "HSK6",
+"score": 0.635
+}
+]
+}

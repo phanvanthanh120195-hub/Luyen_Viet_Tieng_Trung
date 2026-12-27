@@ -1,0 +1,243 @@
+{
+"page": 150,
+"rows": [
+{
+"han": "中立",
+"py": "zhongli",
+"vi": "trung lập",
+"lv": "Hsk6",
+"score": 0.585
+},
+{
+"han": "重量",
+"py": "zhongliang",
+"vi": "trọng lượng",
+"lv": "HSK5",
+"score": 0.592
+},
+{
+"han": "肿瘤",
+"py": "zhongliu",
+"vi": "bướu",
+"lv": "HSK6",
+"score": 0.666
+},
+{
+"han": "终年　",
+"py": "zhongnian",
+"vi": "suốt cả năm",
+"lv": "HSK6",
+"score": 0.597
+},
+{
+"han": "终身",
+"py": "zhongshen",
+"vi": "suốt đời",
+"lv": "HSK6",
+"score": 0.665
+},
+{
+"han": "重视",
+"py": "zhongshi",
+"vi": "coi trọng, xem trọng",
+"lv": "HSK4",
+"score": 0.593
+},
+{
+"han": "忠实　",
+"py": "zhongshi",
+"vi": "trung thành",
+"lv": "HSK6",
+"score": 0.516
+},
+{
+"han": "众所周知",
+"py": "zhongsuozhouzhi",
+"vi": "ai ai cũng biết",
+"lv": "HSK6",
+"score": 0.7
+},
+{
+"han": "中文藝",
+"py": "zhongwén",
+"vi": "tiếng trung",
+"lv": "HSK4",
+"score": 0.505
+},
+{
+"han": "中午國",
+"py": "zhongwu",
+"vi": "buổi trưa",
+"lv": "HSK1",
+"score": 0.452
+},
+{
+"han": "重心",
+"py": "zhongxin",
+"vi": "trọng tâm",
+"lv": "HSK6",
+"score": 0.618
+},
+{
+"han": "中心",
+"py": "zhongxin",
+"vi": "trung tâm",
+"lv": "HSK5",
+"score": 0.434
+},
+{
+"han": "衷心",
+"py": "zhongxin",
+"vi": "chân thành",
+"lv": "HSK6",
+"score": 0.517
+},
+{
+"han": "中旬",
+"py": "zhongxun",
+"vi": "trung tuần, giữa tháng",
+"lv": "HSK5",
+"score": 0.607
+},
+{
+"han": "中央",
+"py": "zhongyang",
+"vi": "trung tậm",
+"lv": "HSK6",
+"score": 0.605
+},
+{
+"han": "重要　",
+"py": "zhongyao",
+"vi": "quan trọng",
+"lv": "HSK3",
+"score": 0.534
+},
+{
+"han": "终于",
+"py": "zhongyu",
+"vi": "cuối cùng",
+"lv": "HSK3",
+"score": 0.664
+},
+{
+"han": "终止",
+"py": "zhongzhi",
+"vi": "chấm cứt",
+"lv": "HSK6",
+"score": 0.661
+},
+{
+"han": "种子",
+"py": "zhongzi",
+"vi": "hạt",
+"lv": "HSK6",
+"score": 0.655
+},
+{
+"han": "种族",
+"py": "zhongzu",
+"vi": "chủng tộc",
+"lv": "HSK6",
+"score": 0.585
+},
+{
+"han": "州",
+"py": "zhou",
+"vi": "châu ( đơn vị hành chính)",
+"lv": "HSK6",
+"score": 0.383
+},
+{
+"han": "粥。",
+"py": "zhou",
+"vi": "cháo",
+"lv": "HSK6",
+"score": 0.631
+},
+{
+"han": "舟人",
+"py": "zhou",
+"vi": "tìnuyền",
+"lv": "HSK6",
+"score": 0.594
+},
+{
+"han": "周边",
+"py": "zhoubian",
+"vi": "chu vi, xung cuanh",
+"lv": "HSK6",
+"score": 0.657
+},
+{
+"han": "周到",
+"py": "zhoudao",
+"vi": "chu đáo",
+"lv": "HSK5",
+"score": 0.515
+},
+{
+"han": "周密",
+"py": "zhoumi",
+"vi": "chu đáo chặt chẽ",
+"lv": "HSK6",
+"score": 0.666
+},
+{
+"han": "周末",
+"py": "zhoumo",
+"vi": "cuối tuần",
+"lv": "HSK3",
+"score": 0.53
+},
+{
+"han": "周年　",
+"py": "zhounian",
+"vi": "đầy năm",
+"lv": "HSK6",
+"score": 0.547
+},
+{
+"han": "周期",
+"py": "zhouqi",
+"vi": "chu kỳ",
+"lv": "HSK6",
+"score": 0.556
+},
+{
+"han": "周围",
+"py": "zhouwéi",
+"vi": "xung quan.h",
+"lv": "HSK4",
+"score": 0.652
+},
+{
+"han": "皱纹",
+"py": "zhouwén",
+"vi": "nếp nhăn",
+"lv": "HSK6",
+"score": 0.666
+},
+{
+"han": "昼夜",
+"py": "zhouye",
+"vi": "ngày và đêm",
+"lv": "HSK6",
+"score": 0.437
+},
+{
+"han": "周折",
+"py": "zhouzhé",
+"vi": "trục trặc, trắc trở",
+"lv": "HSK6",
+"score": 0.654
+},
+{
+"han": "",
+"py": "",
+"vi": "Stat",
+"lv": "",
+"score": 0.0
+}
+]
+}

@@ -1,0 +1,243 @@
+{
+"page": 10,
+"rows": [
+{
+"han": "比如",
+"py": "bir",
+"vi": "ví dụ như, chẳng hạn như",
+"lv": "HSk5",
+"score": 0.521
+},
+{
+"han": "比赛",
+"py": "bisai",
+"vi": "thi đấu",
+"lv": "HSK3",
+"score": 0.663
+},
+{
+"han": "闭塞",
+"py": "bise",
+"vi": "tắc nghẽn, bế tắc",
+"lv": "HSK6",
+"score": 0.504
+},
+{
+"han": "鼻涕",
+"py": "biti",
+"vi": "nước mũi",
+"lv": "HSK6",
+"score": 0.586
+},
+{
+"han": "必需",
+"py": "bixu",
+"vi": "cần",
+"lv": "HSK5",
+"score": 0.657
+},
+{
+"han": "必须",
+"py": "bixu",
+"vi": "phải, cần phải",
+"lv": "HSK3",
+"score": 0.657
+},
+{
+"han": "必要",
+"py": "biyao",
+"vi": "cần thiết",
+"lv": "HSK5",
+"score": 0.66
+},
+{
+"han": "毕业",
+"py": "biye",
+"vi": "tốt nghiệp",
+"lv": "HSK4",
+"score": 0.661
+},
+{
+"han": "碧玉",
+"py": "biyu",
+"vi": "ngọc bích",
+"lv": "HSK6",
+"score": 0.664
+},
+{
+"han": "比喻",
+"py": "biyu",
+"vi": "ví cụ, ví von",
+"lv": "HSK6",
+"score": 0.644
+},
+{
+"han": "比重",
+"py": "bizhong",
+"vi": "tỷ trọng",
+"lv": "HSK6",
+"score": 0.663
+},
+{
+"han": "鼻子",
+"py": "bizi",
+"vi": "mũi",
+"lv": "HSK3",
+"score": 0.66
+},
+{
+"han": "拨打",
+"py": "boda",
+"vi": "gọi (điện t10ại)",
+"lv": "HSK6",
+"score": 0.543
+},
+{
+"han": "博大精深",
+"py": "bodajingshén",
+"vi": "uyên bác quyền thâm",
+"lv": "HSK6",
+"score": 0.794
+},
+{
+"han": "搏斗",
+"py": "bodou",
+"vi": "vật lộn",
+"lv": "HSK6",
+"score": 0.64
+},
+{
+"han": "播放",
+"py": "bofang",
+"vi": "truyền, phát, cưa tin",
+"lv": "HSK6",
+"score": 0.666
+},
+{
+"han": "波浪",
+"py": "bolang",
+"vi": "sóng",
+"lv": "HSK6",
+"score": 0.613
+},
+{
+"han": "博览会",
+"py": "bolanhui",
+"vi": "hội chợ",
+"lv": "HSK6",
+"score": 0.726
+},
+{
+"han": "玻璃",
+"py": "boli",
+"vi": "thủy tinh",
+"lv": "HSK5",
+"score": 0.634
+},
+{
+"han": "伯母",
+"py": "bomü",
+"vi": "bác gái",
+"lv": "HSK6",
+"score": 0.654
+},
+{
+"han": "薄弱",
+"py": "boruo",
+"vi": "bạc nhược, yếu kém",
+"lv": "HSK6",
+"score": 0.663
+},
+{
+"han": "博士。",
+"py": "boshiO",
+"vi": "tiến sĩ",
+"lv": "HSK4",
+"score": 0.694
+},
+{
+"han": "博士人",
+"py": "boshi",
+"vi": "tiến sĩ",
+"lv": "HSK5",
+"score": 0.68
+},
+{
+"han": "波涛汹涌",
+"py": " botaoxiongyong",
+"vi": "sóng cuộn trào dâng",
+"lv": "HSK6",
+"score": 0.645
+},
+{
+"han": "博物馆",
+"py": "bowuguan",
+"vi": "viện bảo tàng",
+"lv": "HSK5",
+"score": 0.748
+},
+{
+"han": "剥削",
+"py": "boxue",
+"vi": "bóc lột, lợi dụng",
+"lv": "HSK6",
+"score": 0.657
+},
+{
+"han": "播种",
+"py": "bozhong",
+"vi": "gieo hạt",
+"lv": "HSK6",
+"score": 0.666
+},
+{
+"han": "脖子",
+"py": "bozi",
+"vi": "cổ",
+"lv": "HSK5",
+"score": 0.664
+},
+{
+"han": "不",
+"py": "bu",
+"vi": "không, chưa",
+"lv": "HSK1",
+"score": 0.451
+},
+{
+"han": "布電",
+"py": "bu",
+"vi": "vải",
+"lv": "HSK5",
+"score": 0.344
+},
+{
+"han": "不敢当",
+"py": "bu gandang",
+"vi": "không cám",
+"lv": "HSK6",
+"score": 0.605
+},
+{
+"han": "不好意思　",
+"py": "bu haoyisi",
+"vi": "cảm thấy xấu hổ",
+"lv": "HSK5",
+"score": 0.653
+},
+{
+"han": "不客气",
+"py": "bu keqi",
+"vi": "không có gì",
+"lv": "HSK1",
+"score": 0.713
+},
+{
+"han": "",
+"py": "",
+"vi": "Stat",
+"lv": "",
+"score": 0.0
+}
+]
+}

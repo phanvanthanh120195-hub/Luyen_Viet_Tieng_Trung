@@ -1,0 +1,786 @@
+{
+ "2:7": {
+  "han": "唉",
+  "pinyin": "āi",
+  "vi": "ôi, than ôi, trời ơi",
+  "level": 5,
+  "ocr": "喉"
+ },
+ "4:0": {
+  "han": "班",
+  "pinyin": "bān",
+  "vi": "lớp",
+  "level": 3,
+  "ocr": ""
+ },
+ "14:0": {
+  "han": "册",
+  "pinyin": "cè",
+  "vi": "sổ, quyển, tập",
+  "level": 5,
+  "ocr": ""
+ },
+ "21:10": {
+  "han": "次",
+  "pinyin": "cì",
+  "vi": "lần",
+  "level": 2,
+  "ocr": "欢"
+ },
+ "31:6": {
+  "han": "蹲",
+  "pinyin": "dūn",
+  "vi": "ngồi xổm",
+  "level": 5,
+  "ocr": ""
+ },
+ "35:9": {
+  "han": "飞禽走兽",
+  "pinyin": "fēiqínzǒushòu",
+  "vi": "chim bay cá nhảy, chim trời cá nước",
+  "level": 6,
+  "ocr": "飞禽走善"
+ },
+ "38:0": {
+  "han": "腐蚀",
+  "pinyin": "fǔshí",
+  "vi": "ăn mòn",
+  "level": 6,
+  "ocr": "魔蚀"
+ },
+ "39:0": {
+  "han": "干杯",
+  "pinyin": "gānbēi",
+  "vi": "cạn ly",
+  "level": 4,
+  "ocr": "千杯"
+ },
+ "42:0": {
+  "han": "工夫",
+  "pinyin": "gōngfu",
+  "vi": "thời gian, người làm thuê, công sức, rảnh rỗi",
+  "level": 6,
+  "ocr": "工"
+ },
+ "51:18": {
+  "han": "画蛇添足",
+  "pinyin": "huàshétiānzú",
+  "vi": "vẽ rắn thêm chân, vẽ vời vô ích, làm chuyện dư thừa",
+  "level": 6,
+  "ocr": "国的深是"
+ },
+ "53:0": {
+  "han": "货币",
+  "pinyin": "huòbì",
+  "vi": "tiền tệ",
+  "level": 6,
+  "ocr": "货市"
+ },
+ "56:0": {
+  "han": "监视",
+  "pinyin": "jiānshì",
+  "vi": "giám thị, theo dõi",
+  "level": 6,
+  "ocr": "临视"
+ },
+ "61:0": {
+  "han": "紧",
+  "pinyin": "jǐn",
+  "vi": "chật",
+  "level": 5,
+  "ocr": "聚"
+ },
+ "64:0": {
+  "han": "旧",
+  "pinyin": "jiù",
+  "vi": "cũ",
+  "level": 3,
+  "ocr": ""
+ },
+ "68:0": {
+  "han": "棵",
+  "pinyin": "kē",
+  "vi": "cây, ngọn",
+  "level": 4,
+  "ocr": ""
+ },
+ "72:0": {
+  "han": "了",
+  "pinyin": "le",
+  "vi": "rồi",
+  "level": 1,
+  "ocr": ""
+ },
+ "73:22": {
+  "han": "理睬",
+  "pinyin": "lǐcǎi",
+  "vi": "để ý, quan tâm",
+  "level": 6,
+  "ocr": "理躲人"
+ },
+ "79:15": {
+  "han": "眯",
+  "pinyin": "mī",
+  "vi": "chợp mắt",
+  "level": 6,
+  "ocr": ""
+ },
+ "82:0": {
+  "han": "目光",
+  "pinyin": "mùguāng",
+  "vi": "ánh mắt, tầm mắt",
+  "level": 6,
+  "ocr": "旦光"
+ },
+ "82:32": {
+  "han": "那儿",
+  "pinyin": "nàr",
+  "vi": "đằng kia",
+  "level": 1,
+  "ocr": "那儿"
+ },
+ "83:0": {
+  "han": "哪儿",
+  "pinyin": "nǎr",
+  "vi": "chỗ nào, đâu",
+  "level": 1,
+  "ocr": "哪儿"
+ },
+ "85:6": {
+  "han": "畔",
+  "pinyin": "pàn",
+  "vi": "bờ, bên (sông, hồ, đường)",
+  "level": 6,
+  "ocr": ""
+ },
+ "86:0": {
+  "han": "碰见",
+  "pinyin": "pèngjiàn",
+  "vi": "gặp",
+  "level": 5,
+  "ocr": "见"
+ },
+ "86:3": {
+  "han": "匹",
+  "pinyin": "pǐ",
+  "vi": "con (ngựa, la…), cuộn, xấp (lụa, vải)",
+  "level": 5,
+  "ocr": "园"
+ },
+ "88:0": {
+  "han": "批评",
+  "pinyin": "pīpíng",
+  "vi": "phê bình",
+  "level": 4,
+  "ocr": "抵评"
+ },
+ "88:4": {
+  "han": "脾气",
+  "pinyin": "píqi",
+  "vi": "tính khí, tâm trạng, tính tình, tính cách",
+  "level": 6,
+  "ocr": "气"
+ },
+ "89:0": {
+  "han": "七",
+  "pinyin": "qī",
+  "vi": "bảy",
+  "level": 1,
+  "ocr": ""
+ },
+ "93:8": {
+  "han": "启事",
+  "pinyin": "qǐshì",
+  "vi": "rao vặt, thông báo",
+  "level": 6,
+  "ocr": "后事"
+ },
+ "93:9": {
+  "han": "启示",
+  "pinyin": "qǐshì",
+  "vi": "gợi ý, gợi cho biết",
+  "level": 6,
+  "ocr": "后示"
+ },
+ "94:17": {
+  "han": "瘸",
+  "pinyin": "qué",
+  "vi": "què quặt",
+  "level": 6,
+  "ocr": "痪"
+ },
+ "95:0": {
+  "han": "屈服",
+  "pinyin": "qūfú",
+  "vi": "khuất phục",
+  "level": 6,
+  "ocr": "属服"
+ },
+ "98:0": {
+  "han": "洒",
+  "pinyin": "sǎ",
+  "vi": "rắc, tung, vẩy",
+  "level": 5,
+  "ocr": "酒"
+ },
+ "101:0": {
+  "han": "生日",
+  "pinyin": "shēngrì",
+  "vi": "sinh nhật",
+  "level": 2,
+  "ocr": "生目"
+ },
+ "109:29": {
+  "han": "素食主义",
+  "pinyin": "sùshízhǔyì",
+  "vi": "chủ nghĩa ăn chay",
+  "level": 6,
+  "ocr": "素食主义"
+ },
+ "110:0": {
+  "han": "素质",
+  "pinyin": "sùzhì",
+  "vi": "tố chất",
+  "level": 6,
+  "ocr": "索质"
+ },
+ "110:19": {
+  "han": "弹钢琴",
+  "pinyin": "tángāngqín",
+  "vi": "đánh đàn piano",
+  "level": 4,
+  "ocr": "弹钢"
+ },
+ "112:0": {
+  "han": "踢足球",
+  "pinyin": "tīzúqiú",
+  "vi": "đá bóng",
+  "level": 2,
+  "ocr": "踢足球"
+ },
+ "114:0": {
+  "han": "通货膨胀",
+  "pinyin": "tōnghuòpéngzhàng",
+  "vi": "sự lạm phát",
+  "level": 6,
+  "ocr": "准究密"
+ },
+ "116:0": {
+  "han": "椭圆",
+  "pinyin": "tuǒyuán",
+  "vi": "hình bầu dục",
+  "level": 6,
+  "ocr": "精圆"
+ },
+ "116:9": {
+  "han": "歪",
+  "pinyin": "wāi",
+  "vi": "nghiêng, lệch, xiêu vẹo",
+  "level": 5,
+  "ocr": ""
+ },
+ "120:15": {
+  "han": "无动于衷",
+  "pinyin": "wúdòngyúzhōng",
+  "vi": "thờ ơ, làm thinh, không chút động lòng",
+  "level": 6,
+  "ocr": "无动于裹"
+ },
+ "129:0": {
+  "han": "嗅觉",
+  "pinyin": "xiùjué",
+  "vi": "khứu giác",
+  "level": 6,
+  "ocr": "觉"
+ },
+ "129:21": {
+  "han": "悬念",
+  "pinyin": "xuánniàn",
+  "vi": "không quên được, thấp thỏm nhớ mong",
+  "level": 6,
+  "ocr": "悬愈"
+ },
+ "130:0": {
+  "han": "雪",
+  "pinyin": "xuě",
+  "vi": "tuyết",
+  "level": 2,
+  "ocr": ""
+ },
+ "131:0": {
+  "han": "呀",
+  "pinyin": "ya",
+  "vi": "a, ô, nhá, nhé…",
+  "level": 4,
+  "ocr": ""
+ },
+ "133:32": {
+  "han": "乙",
+  "pinyin": "yǐ",
+  "vi": "thứ hai, ất, B",
+  "level": 5,
+  "ocr": ""
+ },
+ "134:1": {
+  "han": "一",
+  "pinyin": "yī",
+  "vi": "số một",
+  "level": 1,
+  "ocr": ""
+ },
+ "134:22": {
+  "han": "以及",
+  "pinyin": "yǐjí",
+  "vi": "và",
+  "level": 5,
+  "ocr": "以及人"
+ },
+ "142:8": {
+  "han": "攒",
+  "pinyin": "zǎn",
+  "vi": "tích lũy, trữ, gom lại",
+  "level": 6,
+  "ocr": ""
+ },
+ "143:9": {
+  "han": "眨",
+  "pinyin": "zhǎ",
+  "vi": "nháy mắt",
+  "level": 6,
+  "ocr": ""
+ },
+ "143:17": {
+  "han": "斩钉截铁",
+  "pinyin": "zhǎndīngjiétiě",
+  "vi": "chém đinh chặt sắt, quyết định cứng rắn không do dự",
+  "level": 6,
+  "ocr": "新钉载候"
+ },
+ "143:20": {
+  "han": "长",
+  "pinyin": "cháng / zhǎng",
+  "vi": "dài, lớn, cả, trưởng",
+  "level": 2,
+  "ocr": "长人"
+ },
+ "147:12": {
+  "han": "这儿",
+  "pinyin": "zhèr",
+  "vi": "ở đây, phía này",
+  "level": 1,
+  "ocr": "这儿"
+ },
+ "149:22": {
+  "han": "重",
+  "pinyin": "zhòng",
+  "vi": "nặng",
+  "level": 5,
+  "ocr": "重人"
+ },
+ "152:14": {
+  "han": "嘱咐",
+  "pinyin": "zhǔfù",
+  "vi": "dặn dò, căn dặn",
+  "level": 5,
+  "ocr": "瞩"
+ },
+ "10:12": {
+  "han": "拨打",
+  "pinyin": "bōdǎ",
+  "vi": "gọi (điện thoại)",
+  "level": 6,
+  "ocr": "拨打"
+ },
+ "13:15": {
+  "han": "惭愧",
+  "pinyin": "cánkuì",
+  "vi": "xấu hổ",
+  "level": 5,
+  "ocr": "惭愧"
+ },
+ "14:22": {
+  "han": "搀",
+  "pinyin": "chān",
+  "vi": "trộn, lẫn, nâng, đỡ",
+  "level": 6,
+  "ocr": "搀"
+ },
+ "19:2": {
+  "han": "踌躇",
+  "pinyin": "chóuchú",
+  "vi": "do dự, chần chừ",
+  "level": 6,
+  "ocr": "踌躇"
+ },
+ "26:17": {
+  "han": "蹬",
+  "pinyin": "dēng",
+  "vi": "đạp, giẫm",
+  "level": 6,
+  "ocr": "蹬"
+ },
+ "27:20": {
+  "han": "电子邮件",
+  "pinyin": "diànziyóujiàn",
+  "vi": "e-mail",
+  "level": 3,
+  "ocr": "电子邮件"
+ },
+ "31:15": {
+  "han": "哆嗦",
+  "pinyin": "duōsuo",
+  "vi": "lạnh cóng, căm căm, run cầm cập",
+  "level": 6,
+  "ocr": "哆嗦"
+ },
+ "32:1": {
+  "han": "二氧化碳",
+  "pinyin": "èryǎnghuàtàn",
+  "vi": "CO2",
+  "level": 6,
+  "ocr": "二氧化碳"
+ },
+ "32:11": {
+  "han": "发愁",
+  "pinyin": "fāchóu",
+  "vi": "lo lắng, buồn phiền",
+  "level": 5,
+  "ocr": "发愁"
+ },
+ "35:6": {
+  "han": "非法",
+  "pinyin": "fēifǎ",
+  "vi": "bất hợp pháp, phi pháp",
+  "level": 6,
+  "ocr": "非法"
+ },
+ "35:20": {
+  "han": "分辨",
+  "pinyin": "fēnbiàn",
+  "vi": "phân biệt",
+  "level": 6,
+  "ocr": "分辨"
+ },
+ "35:26": {
+  "han": "吩咐",
+  "pinyin": "fēnfù",
+  "vi": "dặn dò",
+  "level": 6,
+  "ocr": "吩咐"
+ },
+ "36:16": {
+  "han": "奉献",
+  "pinyin": "fèngxiàn",
+  "vi": "kính dâng, hiến dâng",
+  "level": 6,
+  "ocr": "奉献"
+ },
+ "37:6": {
+  "han": "幅",
+  "pinyin": "fú",
+  "vi": "bức (tranh)",
+  "level": 5,
+  "ocr": "幅"
+ },
+ "40:14": {
+  "han": "高速公路",
+  "pinyin": "gāosùgōnglù",
+  "vi": "đường cao tốc",
+  "level": 5,
+  "ocr": "高速公路"
+ },
+ "44:27": {
+  "han": "关于",
+  "pinyin": "guānyú",
+  "vi": "về",
+  "level": 3,
+  "ocr": "关于"
+ },
+ "52:22": {
+  "han": "忽略",
+  "pinyin": "hūlu:è",
+  "vi": "bỏ qua",
+  "level": 6,
+  "ocr": "忽略"
+ },
+ "55:2": {
+  "han": "将军",
+  "pinyin": "jiāngjūn",
+  "vi": "tướng quân",
+  "level": 6,
+  "ocr": "将军"
+ },
+ "56:28": {
+  "han": "狡猾",
+  "pinyin": "jiǎohuá",
+  "vi": "láu lỉnh",
+  "level": 5,
+  "ocr": "狡猾"
+ },
+ "58:12": {
+  "han": "季度",
+  "pinyin": "jìdù",
+  "vi": "quý, 3 tháng",
+  "level": 6,
+  "ocr": "季度"
+ },
+ "61:7": {
+  "han": "兢兢业业",
+  "pinyin": "jīngjīngyèyè",
+  "vi": "cẩn trọng, cẩn thận, cần cù",
+  "level": 6,
+  "ocr": "兢兢业业"
+ },
+ "62:29": {
+  "han": "尽快",
+  "pinyin": "jǐnkuài",
+  "vi": "càng nhanh càng tốt",
+  "level": 6,
+  "ocr": "尽快"
+ },
+ "67:30": {
+  "han": "刻",
+  "pinyin": "kè",
+  "vi": "khắc (15 phút)",
+  "level": 3,
+  "ocr": "刻"
+ },
+ "68:4": {
+  "han": "刻不容缓",
+  "pinyin": "kèbùrónghuǎn",
+  "vi": "cấp bách, vô cùng khẩn cấp",
+  "level": 6,
+  "ocr": "刻不容缓"
+ },
+ "71:20": {
+  "han": "唠叨",
+  "pinyin": "láodao",
+  "vi": "lải nhải, lảm nhảm",
+  "level": 6,
+  "ocr": "唠叨"
+ },
+ "75:2": {
+  "han": "吝啬",
+  "pinyin": "lìnsè",
+  "vi": "bủn xỉn",
+  "level": 6,
+  "ocr": "吝啬"
+ },
+ "80:24": {
+  "han": "名胜古迹",
+  "pinyin": "míngshènggǔjì",
+  "vi": "danh lam thắng cảnh",
+  "level": 5,
+  "ocr": "名胜"
+ },
+ "84:30": {
+  "han": "派别",
+  "pinyin": "pàibié",
+  "vi": "phái, cánh, đảng phái",
+  "level": 6,
+  "ocr": "派别"
+ },
+ "86:11": {
+  "han": "片断",
+  "pinyin": "piànduàn",
+  "vi": "mẩu, một đoạn",
+  "level": 6,
+  "ocr": "片断"
+ },
+ "87:14": {
+  "han": "评价",
+  "pinyin": "píngjià",
+  "vi": "đánh giá",
+  "level": 5,
+  "ocr": "评价"
+ },
+ "90:8": {
+  "han": "翘",
+  "pinyin": "qiáo",
+  "vi": "vênh, vểnh, bênh",
+  "level": 6,
+  "ocr": "翘"
+ },
+ "93:15": {
+  "han": "期望",
+  "pinyin": "qīwàng",
+  "vi": "hy vọng",
+  "level": 6,
+  "ocr": "期望"
+ },
+ "101:29": {
+  "han": "呻吟",
+  "pinyin": "shēnyín",
+  "vi": "rên rỉ",
+  "level": 6,
+  "ocr": "呻吟"
+ },
+ "105:13": {
+  "han": "收到",
+  "pinyin": "shōudào",
+  "vi": "nhận được",
+  "level": 4,
+  "ocr": "收到"
+ },
+ "106:19": {
+  "han": "涮火锅",
+  "pinyin": "shuànhuǒguō",
+  "vi": "lẩu nhúng",
+  "level": 6,
+  "ocr": "涮火锅"
+ },
+ "106:24": {
+  "han": "刷牙",
+  "pinyin": "shuāyá",
+  "vi": "chải răng",
+  "level": 3,
+  "ocr": "刷"
+ },
+ "108:26": {
+  "han": "耸",
+  "pinyin": "sǒng",
+  "vi": "đứng thẳng",
+  "level": 6,
+  "ocr": "耸"
+ },
+ "112:15": {
+  "han": "条",
+  "pinyin": "tiáo",
+  "vi": "cành, mảnh, sợi, con",
+  "level": 3,
+  "ocr": "条"
+ },
+ "117:26": {
+  "han": "畏",
+  "pinyin": "wèi",
+  "vi": "sợ, e sợ",
+  "level": 5,
+  "ocr": "畏"
+ },
+ "122:22": {
+  "han": "想方设法",
+  "pinyin": "xiǎngfāngshèfǎ",
+  "vi": "trăm phương ngàn kế, nghĩ cách này bày cách nọ",
+  "level": 6,
+  "ocr": "想方设法"
+ },
+ "128:12": {
+  "han": "凶恶",
+  "pinyin": "xiōngè",
+  "vi": "hung dữ",
+  "level": 6,
+  "ocr": "凶恶"
+ },
+ "129:4": {
+  "han": "休养",
+  "pinyin": "xiūyǎng",
+  "vi": "nghỉ ngơi điều dưỡng",
+  "level": 6,
+  "ocr": "休养"
+ },
+ "130:14": {
+  "han": "许可",
+  "pinyin": "xǔkě",
+  "vi": "giấy phép",
+  "level": 6,
+  "ocr": "许可"
+ },
+ "131:10": {
+  "han": "养成",
+  "pinyin": "yǎngchéng",
+  "vi": "nuôi dưỡng thành, dưỡng thành",
+  "level": 4,
+  "ocr": "养成"
+ },
+ "131:24": {
+  "han": "烟花爆竹",
+  "pinyin": "yānhuābàozhú",
+  "vi": "pháo hoa, pháo nổ",
+  "level": 6,
+  "ocr": "烟花爆竹"
+ },
+ "133:15": {
+  "han": "压榨",
+  "pinyin": "yāzhà",
+  "vi": "ép, bóc lột",
+  "level": 6,
+  "ocr": "压榨"
+ },
+ "140:26": {
+  "han": "愚昧",
+  "pinyin": "yúmèi",
+  "vi": "dốt",
+  "level": 6,
+  "ocr": "愚昧"
+ },
+ "144:28": {
+  "han": "朝气蓬勃",
+  "pinyin": "zhāoqìpéngbó",
+  "vi": "hăng hái bồng bột như khí thế ban mai",
+  "level": 6,
+  "ocr": "朝气蓬勃"
+ },
+ "3:22": {
+  "han": "掰",
+  "pinyin": "bāi",
+  "vi": "bẻ, tách, tẽ, cạy, vạch",
+  "level": 6,
+  "ocr": "人"
+ },
+ "88:24": {
+  "han": "曝光",
+  "pinyin": "bàoguāng",
+  "vi": "cho hấp thụ ánh sáng",
+  "level": 6,
+  "ocr": "曝光"
+ },
+ "135:0": {
+  "han": "遗留",
+  "pinyin": "yíliú",
+  "vi": "để lại, truyền lại",
+  "level": 6,
+  "ocr": "留"
+ },
+ "141:0": {
+  "han": "酝酿",
+  "pinyin": "yùnniàng",
+  "vi": "ủ rượu, công tác chuẩn bị",
+  "level": 6,
+  "ocr": "云"
+ },
+ "151:3": {
+  "han": "拄",
+  "pinyin": "zhǔ",
+  "vi": "chống (gậy)",
+  "level": 6,
+  "ocr": "挂"
+ },
+ "88:25": {
+  "han": "曝光",
+  "pinyin": "bàoguāng",
+  "vi": "phơi bày",
+  "level": 6,
+  "ocr": "曝光"
+ },
+ "5:3": {
+  "han": "包袱",
+  "pinyin": "bāofu",
+  "vi": "gánh nặng",
+  "level": 6,
+  "ocr": "包茯"
+ },
+ "67:13": {
+  "han": "扛",
+  "pinyin": "gāng",
+  "vi": "khiêng, vác, nâng",
+  "level": 6,
+  "ocr": "扛"
+ },
+ "67:12": {
+  "han": "扛",
+  "pinyin": "káng / gāng",
+  "vi": "khiêng, vác, gánh, nâng",
+  "level": 6,
+  "ocr": "扛"
+ }
+}
