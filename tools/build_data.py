@@ -27,7 +27,7 @@ for lv in range(1, 7):
         f = next((x for x in cands if x['transcriptions']['pinyin'].replace(' ', '') == common), cands[0])
         official.append({
             'han': w['simplified'], 'level': lv,
-            'pinyin': f['transcriptions']['pinyin'].replace(' ', ''),
+            'pinyin': f['transcriptions']['pinyin'].replace(' ', '').replace('u:', 'ü'),
             'key': strip_tones(f['transcriptions']['pinyin']),
             'en': '; '.join(f['meanings'][:2]),
         })

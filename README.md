@@ -40,7 +40,7 @@ Nghĩa tiếng Việt do máy đọc từ ảnh scan: kiểm tra ngẫu nhiên 4
 
 ## Câu ví dụ
 
-`tools/sentences/hsk*.tsv` — mỗi dòng: `chữ Hán ⇥ câu 1 ⇥ dịch 1 ⇥ câu 2 ⇥ dịch 2`. Câu do Claude soạn (không có trong sách), hiện có **HSK1–3 (598 từ, 1.196 câu)**. Pinyin tự tạo bằng `tools/build_sentences.py` (pypinyin theo ngữ cảnh cả câu + pinyin chính thức của từ HSK + quy tắc cho 得/地/长/只…), script cũng kiểm tra mỗi câu chứa đúng từ. Sửa câu: sửa file .tsv rồi chạy `.venv/Scripts/python build_sentences.py`.
+`tools/sentences/hsk*.tsv` — mỗi dòng: `chữ Hán ⇥ câu 1 ⇥ dịch 1 ⇥ câu 2 ⇥ dịch 2`. Câu do Claude soạn (không có trong sách), hiện có đủ **HSK1–6 (4.993 từ, 9.986 câu)**. Pinyin tự tạo bằng `tools/build_sentences.py` (pypinyin theo ngữ cảnh cả câu + pinyin chính thức của từ HSK + quy tắc cho 得/地/长/只…), script cũng kiểm tra mỗi câu chứa đúng từ. Sửa câu: sửa file .tsv rồi chạy `.venv/Scripts/python build_sentences.py`.
 
 ## Tạo lại dữ liệu từ PDF
 

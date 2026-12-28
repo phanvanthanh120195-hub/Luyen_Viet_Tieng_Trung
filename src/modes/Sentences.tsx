@@ -33,7 +33,7 @@ export default function Sentences({ pool, onDone }: { pool: Word[]; onDone: () =
   useEffect(() => { localStorage.setItem(TYPED_KEY, JSON.stringify(typed)) }, [typed])
 
   if (!map) return <div className="panel center"><p>Đang tải câu ví dụ…</p></div>
-  if (!items.length) return <div className="panel center"><h2>Chưa có câu ví dụ cho cấp đang chọn</h2><p className="sub">Hiện đã có câu cho HSK1–3; các cấp khác đang được bổ sung.</p></div>
+  if (!items.length) return <div className="panel center"><h2>Chưa có câu ví dụ cho cấp đang chọn</h2><p className="sub">Hãy chọn thêm cấp độ khác để luyện.</p></div>
 
   const status = (it: Item) => {
     const v = typed[it.key] ?? ''
