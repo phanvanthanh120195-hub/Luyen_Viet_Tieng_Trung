@@ -239,6 +239,11 @@ for w, rmap in zip(words, rowmap):
 words = [{**w, 'id': i + 1} for i, (w, _) in enumerate(merged)]
 # Sửa nghĩa theo chữ Hán (phát hiện khi soạn câu ví dụ) — tools/vi_fix_han.json
 VI_FIX_HAN = json.load(open('vi_fix_han.json', encoding='utf-8')) if os.path.exists('vi_fix_han.json') else {}
+if os.path.exists('vi_fix_han.tsv'):      # thêm: mỗi dòng "chữ Hán<TAB>nghĩa đúng"
+    for line in open('vi_fix_han.tsv', encoding='utf-8'):
+        if '\t' in line and not line.startswith('#'):
+            h, v = line.rstrip('\n').split('\t', 1)
+            VI_FIX_HAN[h.strip()] = v.strip()
 PY_FIX_HAN = json.load(open('pinyin_fix_han.json', encoding='utf-8')) if os.path.exists('pinyin_fix_han.json') else {}
 for w in words:
     if w['han'] in VI_FIX_HAN:
